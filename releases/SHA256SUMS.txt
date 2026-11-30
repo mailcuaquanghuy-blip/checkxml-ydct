@@ -1,0 +1,2 @@
+f622e1e7ac07287bb2895eb5a3cc04b8010e9a65a0412fbc17d5b0fc82bfe509  releases/MinicheckXML-v1.9.0.zip
+e6d593c480361a25c19f485c494a751d54afa9b1c05ce1d79d8a2c2c15541a15  rules/history/rulepack-v48.bin
