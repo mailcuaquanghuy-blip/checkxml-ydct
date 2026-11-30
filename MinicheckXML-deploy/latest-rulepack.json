@@ -1,0 +1,10 @@
+{
+  "version": "v48",
+  "url": "https://<GITHUB_USERNAME>.github.io/<REPO_NAME>/rules/history/rulepack-v48.bin",
+  "filename": "rulepack-v48.bin",
+  "sha256": "e6d593c480361a25c19f485c494a751d54afa9b1c05ce1d79d8a2c2c15541a15",
+  "size_bytes": 139398,
+  "public_key_url": "https://<GITHUB_USERNAME>.github.io/<REPO_NAME>/rules/dev-public.key",
+  "released_at": "2026-11-30T07:52:00+07:00",
+  "notes": "Bộ quy tắc rà soát XML BHYT phiên bản v48 (đã ký số)."
+}

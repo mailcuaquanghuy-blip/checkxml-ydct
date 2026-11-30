@@ -1,0 +1,10 @@
+{
+  "version": "1.9.0",
+  "url": "https://<GITHUB_USERNAME>.github.io/<REPO_NAME>/releases/MinicheckXML-v1.9.0.zip",
+  "filename": "MinicheckXML-v1.9.0.zip",
+  "sha256": "f622e1e7ac07287bb2895eb5a3cc04b8010e9a65a0412fbc17d5b0fc82bfe509",
+  "size_bytes": 15628606,
+  "min_dotnet": "4.8",
+  "released_at": "2026-11-30T07:52:00+07:00",
+  "notes": "Phiên bản MinicheckXML 1.9.0 kèm bộ quy tắc rà soát XML BHYT v48."
+}
